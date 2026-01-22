@@ -1,0 +1,12 @@
+Küsimus 1: ÕIGE
+  Kasutaja: Programmeerimiskeel
+  Õige: Programmeerimiskeel
+
+Küsimus 2: ÕIGE
+  Kasutaja: .py
+  Õige: .py
+
+Küsimus 4: ÕIGE
+  Kasutaja: #
+  Õige: #
+

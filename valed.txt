@@ -1,0 +1,4 @@
+Küsimus 3: VALE
+  Kasutaja: Helistab emale
+  Õige: Näitab väljundit
+
